@@ -1,6 +1,6 @@
-# Révision Pix
+# Révision Environement Numerique
 
-Site de révision en une seule page pour le cours Pix / C2i (réseaux, sécurité, formats, données).
+Site de révision en une seule page pour le cours Environement Numerique / C2i (réseaux, sécurité, formats, données).
 
 ## Utilisation
 
